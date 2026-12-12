@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Nokia Ilon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <div class="brand">NOKIA</div>
+    <div class="screen">
+      <div class="hud"><span>Ball: <span id="score">0</span></span><span>Rekord: <span id="best">0</span></span></div>
+      <canvas id="game" width="360" height="360"></canvas>
+    </div>
+    <div class="pad">
+      <button class="up" data-dir="up">▲</button>
+      <button class="left" data-dir="left">◀</button>
+      <button class="mid" id="startBtn">OK</button>
+      <button class="right" data-dir="right">▶</button>
+      <button class="down" data-dir="down">▼</button>
+    </div>
+    <div class="help">Strelkalar yoki WASD | Bo'sh joy: boshlash/pauza</div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
